@@ -1,17 +1,159 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Aayushman Vibhu is a Computer Science student at Arizona State University building AI-powered products, full-stack applications, and retrieval systems."
-    />
-    <title>Aayushman Vibhu | AI & Software Engineering</title>
-    <script type="module" crossorigin src="./assets/index-Ghu6J8-V.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Du5C3x2D.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111210">
+  <meta name="description" content="Aayushman Vibhu — product builder, computer science student and curious human. Explore MoodShift, RepoRush, Flyture and AIDed.">
+  <title>Aayushman Vibhu — Built with curiosity.</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Aayushman Vibhu home">AV<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="https://github.com/AayushmanVibhu" target="_blank" rel="noopener">GitHub</a>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AAYUSHMAN VIBHU <span class="meta-separator">/</span> TEMPE, AZ</p>
+        <h1>Building things<br> I wish <em>existed<span>.</span></em></h1>
+        <p class="intro">I'm a product builder and computer science student at ASU. I turn little obsessions into software that people might genuinely want to use.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">Explore my work</a>
+          <a class="button plain" href="#about">A little about me</a>
+        </div>
+      </div>
+      <aside class="portrait-panel" aria-label="Portrait of Aayushman Vibhu">
+        <div class="portrait-frame">
+          <img src="assets/aayushman.jpeg" alt="Aayushman wearing sunglasses and a black jacket" width="849" height="1037" fetchpriority="high">
+          <div class="portrait-noise"></div>
+          <span class="portrait-number">01 / 04</span>
+          <span class="portrait-tag">CURIOUS BY DEFAULT</span>
+          <div class="portrait-stamp" aria-hidden="true"><span>AV</span><small>PRODUCT<br>BUILDER</small></div>
+        </div>
+        <div class="portrait-caption"><span>Currently building & learning.</span><span class="mono">TEMPE · ARIZONA</span></div>
+      </aside>
+    </section>
+
+    <div class="ticker" aria-label="Areas of interest">
+      <div class="ticker-track">
+        <span>PRODUCT THINKING</span><b>✳</b><span>CREATIVE TECHNOLOGY</span><b>✳</b><span>REAL-WORLD PROBLEMS</span><b>✳</b><span>BUILDING IN PUBLIC</span><b>✳</b>
+        <span aria-hidden="true">PRODUCT THINKING</span><b aria-hidden="true">✳</b><span aria-hidden="true">CREATIVE TECHNOLOGY</span><b aria-hidden="true">✳</b><span aria-hidden="true">REAL-WORLD PROBLEMS</span><b aria-hidden="true">✳</b><span aria-hidden="true">BUILDING IN PUBLIC</span><b aria-hidden="true">✳</b>
+      </div>
+    </div>
+
+    <section id="work" class="work wrap">
+      <div class="section-top"><p class="eyebrow">01 — SELECTED WORK</p><span class="mono muted">2026 / ONGOING EXPLORATIONS</span></div>
+      <div class="section-heading"><h2>Made from<br> <em>curiosity<span>.</span></em></h2><p>Different problems, one obsession: making useful things feel a little more human.</p></div>
+      <div class="project-grid">
+        <article class="project mood">
+          <div class="project-visual mood-visual">
+            <div class="visual-meta"><span>01 / AUDIO EXPERIENCE</span><span>INTERACTIVE CONCEPT</span></div>
+            <div class="audio-ui">
+              <div class="audio-header"><span class="audio-logo">◉ <strong>MoodShift</strong></span><span class="mono tiny">SOUND, YOUR WAY</span></div>
+              <div class="waveform" id="waveform" aria-hidden="true"></div>
+              <div class="audio-controls">
+                <button type="button" class="audio-play" id="audio-play" aria-label="Play generated audio sample" aria-pressed="false">▶</button>
+                <div class="audio-mode" role="group" aria-label="Sample audio mode"><button type="button" data-mode="original" aria-pressed="true">Original</button><button type="button" data-mode="shifted" aria-pressed="false">Shifted</button></div>
+                <span class="audio-state mono tiny" id="audio-state" aria-live="polite">DEMO</span>
+              </div>
+              <p class="demo-caption">Original synthesized sample · pitch + reverb preview</p>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-title"><h3>MoodShift<span>.</span></h3><span class="project-tag">AUDIO / AI</span></div>
+            <p>Music shouldn't sound the same every time. MoodShift lets you personalize your listening experience with real-time pitch and reverb, vocal separation, and more.</p>
+            <div class="project-bottom"><span class="mono small-label">CO-BUILT · 2026 · $500 PITCH AWARD</span><a class="project-link" href="https://github.com/Kgoel07/MoodShift" target="_blank" rel="noopener" aria-label="View MoodShift on GitHub"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.75 1.75M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.75-1.75"/></svg></a></div>
+          </div>
+        </article>
+        <article class="project repo">
+          <div class="project-visual repo-visual">
+            <div class="visual-meta"><span>02 / DEVELOPER TOOLS</span><span>MINI CHALLENGE</span></div>
+            <div class="code-ui">
+              <div class="editor-header"><span class="editor-dots"><i></i><i></i><i></i></span><span class="mono">challenge.js</span><span class="editor-label">1 BUG</span></div>
+              <div class="code-lines" aria-label="Code sample: loop accesses array elements using less than or equal to items length">
+                <div><span>1</span><code><b>const</b> items = [12, 24, 48];</code></div>
+                <div><span>2</span><code><b>let</b> total = 0;</code></div>
+                <div class="problem-line"><span>3</span><code><b>for</b> (let i = 0; i <mark id="operator">&lt;=</mark> items.length; i++) {</code></div>
+                <div><span>4</span><code>  total += items[i];</code></div>
+                <div><span>5</span><code>}</code></div>
+              </div>
+              <div class="challenge-controls"><span id="challenge-status" aria-live="polite">Fix the loop condition:</span><div><button type="button" data-answer="wrong">&lt;=</button><button type="button" data-answer="correct">&lt;</button></div></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-title"><h3>RepoRush<span>.</span></h3><span class="project-tag">DEVTOOLS / LEARNING</span></div>
+            <p>AI can write code. Can you debug it? Practice finding and fixing bugs in generated repositories, rather than isolated algorithm exercises.</p>
+            <div class="project-bottom"><span class="mono small-label">PRODUCT BUILD · 2026</span><a class="project-link" href="https://repo-rush.vercel.app" target="_blank" rel="noopener" aria-label="Open RepoRush"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.75 1.75M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.75-1.75"/></svg></a></div>
+          </div>
+        </article>
+        <article class="project fly">
+          <div class="project-visual fly-visual">
+            <div class="visual-meta"><span>03 / TRAVEL TECH</span><span>PRODUCT CONCEPT</span></div>
+            <div class="travel-ui" aria-hidden="true">
+              <div class="travel-header"><span>✈ <strong>flyture.</strong></span><span>EXPLORE THE UNEXPECTED</span></div>
+              <div class="travel-main"><div><small>YOUR NEXT ESCAPE</small><strong>Phoenix<br><em>to anywhere.</em></strong><span class="travel-chip">Find inspiration</span></div><svg viewBox="0 0 230 150" fill="none"><path d="M20 115 C65 8 100 145 204 32" stroke="#e1fae3" stroke-width="2" stroke-dasharray="5 6"/><circle cx="20" cy="115" r="7" fill="#eaffd5"/><circle cx="204" cy="32" r="6" fill="#eaffd5"/><circle cx="204" cy="32" r="16" stroke="#eaffd5" opacity=".4"/><path d="m125 68 21-9-9 20-4-8z" fill="#eaffd5"/></svg></div>
+              <div class="travel-footer"><span>DISCOVER</span><span>PLAN</span><span>SAVE</span><span>GO</span></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-title"><h3>Flyture<span>.</span></h3><span class="project-tag">TRAVEL / PRODUCT</span></div>
+            <p>An AI-powered travel discovery and planning platform bringing together destination inspiration, flight search and location-aware experiences.</p>
+            <div class="project-bottom"><span class="mono small-label">FOUNDER · 2026 · 100+ CURATED EXPERIENCES</span><a class="project-link" href="https://flyture.co" target="_blank" rel="noopener" aria-label="Open Flyture"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.75 1.75M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.75-1.75"/></svg></a></div>
+          </div>
+        </article>
+        <article class="project aid">
+          <div class="project-visual aid-visual">
+            <div class="visual-meta"><span>04 / HEALTH LITERACY</span><span>PRODUCT CONCEPT</span></div>
+            <div class="aid-ui" aria-hidden="true">
+              <div class="aid-header"><span>✚ <strong>AIDed</strong></span><span class="mono">INSURANCE, EXPLAINED</span></div>
+              <div class="aid-content"><div class="doc"><span>INSURANCE POLICY</span><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="aid-arrow">→</div><div class="result"><span>IN PLAIN LANGUAGE</span><div>01 <i></i></div><div>02 <i></i></div><div>03 <i></i></div><small>Less confusion. More clarity.</small></div></div>
+              <div class="aid-award">✳ 2ND PLACE — ASU SCALEU HACKATHON</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-title"><h3>AIDed<span>.</span></h3><span class="project-tag">AI / HEALTHCARE</span></div>
+            <p>Making complex insurance policies easier to understand through semantic search and AI-powered guidance that translates dense documents into actionable next steps.</p>
+            <div class="project-bottom"><span class="mono small-label">TEAM BUILD · 2026 · $1,500 HACKATHON PRIZE</span><span class="project-award" aria-label="Award-winning project">✳</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about wrap">
+      <div class="section-top"><p class="eyebrow">02 — THE HUMAN BEHIND THE BUILDS</p><span class="mono muted">A LITTLE CONTEXT</span></div>
+      <div class="about-grid">
+        <div><h2>Not just<br> <em>the code<span>.</span></em></h2><p class="about-large">I'm interested in the space between technology and the people who actually use it.</p></div>
+        <div class="about-copy"><p>I'm studying Computer Science at Arizona State University, graduating in 2028. I’ve explored everything from AI search and full-stack applications to travel technology, music, and developer tools.</p><p>My favorite part is finding a problem, experimenting with a solution, and watching an idea turn into something real. I care as much about whether a product makes sense to people as I do about how it works underneath.</p><p>Outside the screen, I’ve performed music at university events, helped build student communities, and worked in event operations.</p></div>
+      </div>
+      <div class="facts"><div><strong>BS<span>.</span></strong><p>Computer Science at ASU</p></div><div><strong>2028<span>.</span></strong><p>Expected graduation</p></div><div><strong>2nd<span>.</span></strong><p>ScaleU & AI Makerspace Grand Finale</p></div><div><strong>∞<span>.</span></strong><p>Things still to learn</p></div></div>
+    </section>
+
+    <section id="experience" class="experience wrap">
+      <div class="section-top"><p class="eyebrow">03 — EXPERIENCE & EXPLORATION</p><span class="mono muted">THE JOURNEY SO FAR</span></div>
+      <div class="experience-grid">
+        <h2>Always<br> <em>building<span>.</span></em></h2>
+        <div class="experience-list">
+          <article><div><strong>Flyture</strong><p>Founder & Full-Stack Developer</p></div><span>2026</span></article>
+          <article><div><strong>Global Chamber</strong><p>AI & Software Engineering Intern</p></div><span>2026</span></article>
+          <article><div><strong>ASU Health</strong><p>Events Assistant</p></div><span>2026</span></article>
+          <article><div><strong>Brain Computing Club</strong><p>Co-founder & Director</p></div><span>ASU</span></article>
+        </div>
+      </div>
+      <div class="toolkit"><span class="eyebrow">TOOLS I REACH FOR</span><div>React <i>·</i> Next.js <i>·</i> TypeScript <i>·</i> Python <i>·</i> Supabase <i>·</i> OpenAI API <i>·</i> RAG <i>·</i> Git</div></div>
+    </section>
+
+    <footer id="contact" class="contact">
+      <div class="wrap contact-inner"><p class="eyebrow">04 — SAY HELLO</p><h2>Let's build<br> something <em>interesting<span>.</span></em></h2><p>Have an idea, a problem worth solving, or just something cool to talk about?</p><a class="button primary" href="mailto:anola293@asu.edu">Get in touch</a><div class="footer-bottom"><span>© 2026 Aayushman Vibhu</span><div><a href="https://github.com/AayushmanVibhu" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/aayushman-vibhu-723b99282" target="_blank" rel="noopener">LinkedIn</a></div><a href="#home">Back to top</a></div></div>
+    </footer>
+  </main>
+</body>
 </html>
